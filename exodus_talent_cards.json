@@ -1,0 +1,3072 @@
+[
+  {
+    "category": "Talent Cards",
+    "name": "3DMG Mechanics",
+    "file": "3dmg_mechanics.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "3DMG Training",
+    "file": "3dmg_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Absolute Builder",
+    "file": "absolute_builder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Absolute Strength",
+    "file": "absolute_strength.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Absolving",
+    "file": "absolving.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Absorb",
+    "file": "absorb.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Acrobat",
+    "file": "acrobat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adapted Body",
+    "file": "adapted_body.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenaline Feat",
+    "file": "adrenaline_feat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenaline Frenzy",
+    "file": "adrenaline_frenzy.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenaline",
+    "file": "adrenaline.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenaline Rush",
+    "file": "adrenaline_rush.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenaline Shot",
+    "file": "adrenaline_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Adrenal Surge",
+    "file": "adrenal_surge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Advanced ODM Training",
+    "file": "advanced_odm_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Agile",
+    "file": "agile.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Agitation",
+    "file": "agitation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Aim for the Head",
+    "file": "aim_for_the_head.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "All is Well",
+    "file": "all_is_well.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Alone and Afraid",
+    "file": "alone_and_afraid.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "A Man's Best Friend",
+    "file": "a_man_s_best_friend.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Amphibian",
+    "file": "amphibian.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Anchor",
+    "file": "anchor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Angels Reach",
+    "file": "angels_reach.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Animal Fat",
+    "file": "animal_fat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Anti Friendly Fire Policy",
+    "file": "anti_friendly_fire_policy.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Apex",
+    "file": "apex.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Apex Predator",
+    "file": "apex_predator.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Appreciative Comrades",
+    "file": "appreciative_comrades.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Armor Piercing",
+    "file": "armor_piercing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Assisting Technique",
+    "file": "assisting_technique.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Attentive Soldier",
+    "file": "attentive_soldier.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Attritioned",
+    "file": "attritioned.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Avenger",
+    "file": "avenger.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Back in Action",
+    "file": "back_in_action.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Back on Your Feet",
+    "file": "back_on_your_feet.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Backstabber",
+    "file": "backstabber.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bad Apple",
+    "file": "bad_apple.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bandage Removal",
+    "file": "bandage_removal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Banner of Ymir",
+    "file": "banner_of_ymir.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Banner",
+    "file": "banner.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bare Knuckle",
+    "file": "bare_knuckle.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bar Fight",
+    "file": "bar_fight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bar Stance",
+    "file": "bar_stance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Battle Buddy",
+    "file": "battle_buddy.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Battle Ready",
+    "file": "battle_ready.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Beacon Flare",
+    "file": "beacon_flare.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Beast Ward",
+    "file": "beast_ward.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bedside Manner",
+    "file": "bedside_manner.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Berserker",
+    "file": "berserker.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Better is Together",
+    "file": "better_is_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Blade Dance",
+    "file": "blade_dance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Blade Throw",
+    "file": "blade_throw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bloodbond",
+    "file": "bloodbond.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Blood Hound",
+    "file": "blood_hound.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Blood is Fuel",
+    "file": "blood_is_fuel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Blood Ties",
+    "file": "blood_ties.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bob",
+    "file": "bob.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Body Shield",
+    "file": "body_shield.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Born to Save",
+    "file": "born_to_save.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Both Wires",
+    "file": "both_wires.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Boulder",
+    "file": "boulder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Braced Shot",
+    "file": "braced_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Brace",
+    "file": "brace.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Brawlers Luck",
+    "file": "brawlers_luck.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Breach",
+    "file": "breach.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Breathe Freely",
+    "file": "breathe_freely.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Brotherhood",
+    "file": "brotherhood.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bull Neck",
+    "file": "bull_neck.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bull Rush",
+    "file": "bull_rush.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Bulwark",
+    "file": "bulwark.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Calloused",
+    "file": "calloused.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cannoneer's Tool Kit",
+    "file": "cannoneer_s_tool_kit.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cannon Instructor",
+    "file": "cannon_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cannon Speed Reload",
+    "file": "cannon_speed_reload.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cannon Training",
+    "file": "cannon_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Can We Fix It",
+    "file": "can_we_fix_it.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Captivated Kill",
+    "file": "captivated_kill.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cardio",
+    "file": "cardio.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Carrying Whisper",
+    "file": "carrying_whisper.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cartridge Belt",
+    "file": "cartridge_belt.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cat Feet",
+    "file": "cat_feet.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cavalry Assist",
+    "file": "cavalry_assist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Chain Pull",
+    "file": "chain_pull.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cheap Shot",
+    "file": "cheap_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Clean Cut",
+    "file": "clean_cut.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Clean Work",
+    "file": "clean_work.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Clear Comms",
+    "file": "clear_comms.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Clipped Wings",
+    "file": "clipped_wings.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Close Quarters",
+    "file": "close_quarters.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Combat Medic",
+    "file": "combat_medic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Combat Surgeon",
+    "file": "combat_surgeon.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Comeback Kid",
+    "file": "comeback_kid.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Commanders Charge",
+    "file": "commanders_charge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Commanders Drill",
+    "file": "commanders_drill.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Common Draw",
+    "file": "common_draw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Conservationist",
+    "file": "conservationist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Consistent Conservation",
+    "file": "consistent_conservation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Consistent Practice",
+    "file": "consistent_practice.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Coordinate Calculation",
+    "file": "coordinate_calculation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Counter",
+    "file": "counter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Crippling Shot",
+    "file": "crippling_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Crippling Slice",
+    "file": "crippling_slice.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Crossfire",
+    "file": "crossfire.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cry for Help",
+    "file": "cry_for_help.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Cuff Belt",
+    "file": "cuff_belt.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Culinary Master",
+    "file": "culinary_master.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Damsel in Distress",
+    "file": "damsel_in_distress.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Danger Sense",
+    "file": "danger_sense.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dark Horse",
+    "file": "dark_horse.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Deadeye",
+    "file": "deadeye.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dead Gas",
+    "file": "dead_gas.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Deadshot",
+    "file": "deadshot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Deadweight",
+    "file": "deadweight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Death Mark",
+    "file": "death_mark.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Decent Game",
+    "file": "decent_game.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Deep Mending",
+    "file": "deep_mending.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Defense",
+    "file": "defense.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Delicate Repairs",
+    "file": "delicate_repairs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Desensitized",
+    "file": "desensitized.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Desperate Measures",
+    "file": "desperate_measures.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Devastation",
+    "file": "devastation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dexterous Hand",
+    "file": "dexterous_hand.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dig Deep",
+    "file": "dig_deep.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dire Situation",
+    "file": "dire_situation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dirty Hands",
+    "file": "dirty_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Disarm Strike",
+    "file": "disarm_strike.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Distance Calculation",
+    "file": "distance_calculation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Distance",
+    "file": "distance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Doctors Orders",
+    "file": "doctors_orders.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dodge Mastery",
+    "file": "dodge_mastery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Dodge",
+    "file": "dodge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Don't Hurt Them",
+    "file": "don_t_hurt_them.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Don't Look Back",
+    "file": "dont_look_back.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Don't Tread on Me",
+    "file": "dont_tread_on_me.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Drum Solo",
+    "file": "drum_solo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Drunkard",
+    "file": "drunkard.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Duck and Weave",
+    "file": "duck_and_weave.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Duck",
+    "file": "duck.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Durable Blades",
+    "file": "durable_blades.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Eavesdropper",
+    "file": "eavesdropper.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Echolocation",
+    "file": "echolocation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Efficient Together",
+    "file": "efficient_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Egoist",
+    "file": "egoist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Elbow Cutter",
+    "file": "elbow_cutter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Electric Engine",
+    "file": "electric_engine.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Emergency Bandage",
+    "file": "emergency_bandage.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Emergency Eject",
+    "file": "emergency_eject.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Emergency Gas",
+    "file": "emergency_gas.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Emergency Response",
+    "file": "emergency_response.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Emergency Resuscitation Procedure",
+    "file": "emergency_resuscitation_procedure.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Encore",
+    "file": "encore.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Engarde",
+    "file": "engarde.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Equestrian",
+    "file": "equestrian.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Escape Artist",
+    "file": "escape_artist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Escapee",
+    "file": "escapee.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Evasive Maneuver",
+    "file": "evasive_maneuver.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Executioner",
+    "file": "executioner.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Eye From Above",
+    "file": "eye_from_above.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Family Mourning",
+    "file": "family_mourning.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Far Wall",
+    "file": "far_wall.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Faster Together",
+    "file": "faster_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fastest Hand in the West",
+    "file": "fastest_hand_in_the_west.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fear",
+    "file": "fear.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Feeling Better Than Ever",
+    "file": "feeling_better_than_ever.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Field Dressing",
+    "file": "field_dressing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Field Medic",
+    "file": "field_medic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Field Presence",
+    "file": "field_presence.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Field Recovery",
+    "file": "field_recovery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Field Surgeon",
+    "file": "field_surgeon.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fighter That Never Retreats",
+    "file": "fighter_that_never_retreats.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fighting Withdrawal",
+    "file": "fighting_withdrawal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fight Or Flight",
+    "file": "fight_or_flight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Final Stand",
+    "file": "final_stand.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Finishing Touch",
+    "file": "finishing_touch.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Firearms Instructor",
+    "file": "firearms_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Firearm Training",
+    "file": "firearm_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fire in the Hole",
+    "file": "fire_in_the_hole.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Firm Grip",
+    "file": "firm_grip.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Firm Stance",
+    "file": "firm_stance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "First on Scene",
+    "file": "first_on_scene.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "First Responder",
+    "file": "first_responder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "First Strike",
+    "file": "first_strike.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Flare Expert",
+    "file": "flare_expert.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Flashstep",
+    "file": "flashstep.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Flourish",
+    "file": "flourish.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Flow Channel",
+    "file": "flow_channel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Flow V2",
+    "file": "flow_v2.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fold",
+    "file": "fold.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Follow Through",
+    "file": "follow_through.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Forger",
+    "file": "forger.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "For I Am the Blade",
+    "file": "for_i_am_the_blade.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Formation",
+    "file": "formation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Freedom",
+    "file": "freedom.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Friend Or Foe",
+    "file": "friend_or_foe.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Friendship Prevails",
+    "file": "friendship_prevails.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Friends with Benefits",
+    "file": "friends_with_benefits.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Frost Dweller",
+    "file": "frost_dweller.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Full Commitment",
+    "file": "full_commitment.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Full Send",
+    "file": "full_send.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Full Speed Ahead",
+    "file": "full_speed_ahead.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Full Stomach",
+    "file": "full_stomach.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fully Stocked",
+    "file": "fully_stocked.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Fur Coat",
+    "file": "fur_coat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Furioso",
+    "file": "furioso.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gap",
+    "file": "gap.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Garrison Resupply",
+    "file": "garrison_resupply.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gas Dodge",
+    "file": "gas_dodge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gas Giant",
+    "file": "gas_giant.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gas Jump",
+    "file": "gas_jump.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gas Leap",
+    "file": "gas_leap.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gas Runner",
+    "file": "gas_runner.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gaz Guzzler",
+    "file": "gaz_guzzler.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Generation III Training",
+    "file": "generation_iii_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Germaphobe",
+    "file": "germaphobe.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Get 'em Down",
+    "file": "get_em_down.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Get Up",
+    "file": "get_up.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "G Force Training",
+    "file": "g_force_training.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Ghost",
+    "file": "ghost.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Glider",
+    "file": "glider.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "GM Adaptive Reflex",
+    "file": "gm_adaptive_reflex.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "GM Precision Instinct",
+    "file": "gm_precision_instinct.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "GM Predator's Focus",
+    "file": "gm_predators_focus.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "GM Relentless Pursuit",
+    "file": "gm_relentless_pursuit.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "GM Survival Response",
+    "file": "gm_survival_response.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Golden Savior",
+    "file": "golden_savior.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gotta Go",
+    "file": "gotta_go.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Grim Reaper",
+    "file": "grim_reaper.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Ground Slide",
+    "file": "ground_slide.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Guardian Angel",
+    "file": "guardian_angel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Guardian",
+    "file": "guardian.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gun and Steel",
+    "file": "gun_and_steel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gun Quickdraw",
+    "file": "gun_quickdraw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gunslinger",
+    "file": "gunslinger.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gutter",
+    "file": "gutter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Gymnast",
+    "file": "gymnast.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hamstring Cutter",
+    "file": "hamstring_cutter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Handcut",
+    "file": "handcut.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Handshake Mastery",
+    "file": "handshake_mastery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hang Tough",
+    "file": "hang_tough.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hardened Body Harden",
+    "file": "hardened_body_harden.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hardened Body",
+    "file": "hardened_body.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hardened Rig",
+    "file": "hardened_rig.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hard Soles",
+    "file": "hard_soles.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Harmonious",
+    "file": "harmonious.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Haste Makes Waste",
+    "file": "haste_makes_waste.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Haymaker",
+    "file": "haymaker.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Heavy Swing",
+    "file": "heavy_swing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Helping Hands",
+    "file": "helping_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hemorrhage",
+    "file": "hemorrhage.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Herald",
+    "file": "herald.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "High Caliber",
+    "file": "high_caliber.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hip Shooter",
+    "file": "hip_shooter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hired Hand",
+    "file": "hired_hand.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hit and Run",
+    "file": "hit_and_run.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hold the Line",
+    "file": "hold_the_line.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hollow Point",
+    "file": "hollow_point.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Honorable",
+    "file": "honorable.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Honorbound",
+    "file": "honorbound.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hook Momentum",
+    "file": "hook_momentum.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hope",
+    "file": "hope.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Horse Legs",
+    "file": "horse_legs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Horse Whisperer",
+    "file": "horse_whisperer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Houdini",
+    "file": "houdini.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hunter's Sense",
+    "file": "hunter_s_sense.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Hyperfocus",
+    "file": "hyperfocus.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Immortal",
+    "file": "immortal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Immovable Object",
+    "file": "immovable_object.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Impulse Master",
+    "file": "impulse_master.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Impulse",
+    "file": "impulse.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Inclusive Healer",
+    "file": "inclusive_healer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Incoming",
+    "file": "incoming.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Instinctive Helper",
+    "file": "instinctive_helper.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Intimidation",
+    "file": "intimidation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Investigator",
+    "file": "investigator.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Ironbound Limbs",
+    "file": "ironbound_limbs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Iron Fists",
+    "file": "iron_fists.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Iron Jaw",
+    "file": "iron_jaw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Iron Lungs",
+    "file": "iron_lungs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Iron Will",
+    "file": "iron_will.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Jailbreak",
+    "file": "jailbreak.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Jolting Pain",
+    "file": "jolting_pain.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Juggernaut",
+    "file": "juggernaut.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Jump Master",
+    "file": "jump_master.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Keen Instinct",
+    "file": "keen_instinct.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Keeping in Stride",
+    "file": "keeping_in_stride.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Keep Moving",
+    "file": "keep_moving.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Kill Confirmed",
+    "file": "kill_confirmed.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killer Instinct",
+    "file": "killer_instinct.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Kill Shot",
+    "file": "kill_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killua Flash",
+    "file": "killua_flash.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killua Godspeed",
+    "file": "killua_godspeed.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killua",
+    "file": "killua.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killua Rhythm Echo",
+    "file": "killua_rhythm_echo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Killua Thunderbolt",
+    "file": "killua_thunderbolt.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Kings Awakening",
+    "file": "kings_awakening.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Kings Will",
+    "file": "kings_will.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Knife Fighter",
+    "file": "knife_fighter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Last Marathon",
+    "file": "last_marathon.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Late ODM Civilian",
+    "file": "late_odm_civilian.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Leap Mastery",
+    "file": "leap_mastery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Liberator",
+    "file": "liberator.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lifeline",
+    "file": "lifeline.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Light Carrier",
+    "file": "light_carrier.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Light Frame",
+    "file": "light_frame.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lightweight",
+    "file": "lightweight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Logistics",
+    "file": "logistics.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Long Shot",
+    "file": "long_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Long Wire",
+    "file": "long_wire.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Loosen the Grip",
+    "file": "loosen_the_grip.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Ashes of Humanity",
+    "file": "lore_ashes_of_humanity.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Battle Hardened",
+    "file": "lore_battle_hardened.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Bulwark of Humanity",
+    "file": "lore_bulwark_of_humanity.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Deadeye",
+    "file": "lore_deadeye.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Genetic Machine",
+    "file": "lore_genetic_machine.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Humanitys Spear",
+    "file": "lore_humanitys_spear.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Iron Resolve",
+    "file": "lore_iron_resolve.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Kings Bastion",
+    "file": "lore_kings_bastion.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Last Vanguard",
+    "file": "lore_last_vanguard.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Mighty Mouse",
+    "file": "lore_mighty_mouse.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Sentinel of the Walls",
+    "file": "lore_sentinel_of_the_walls.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore the Unbroken",
+    "file": "lore_the_unbroken.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lore Wings of Resolve",
+    "file": "lore_wings_of_resolve.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Love",
+    "file": "love.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Low Blow",
+    "file": "low_blow.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Loyal Steed",
+    "file": "loyal_steed.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Lunge",
+    "file": "lunge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Manipulator of Odds",
+    "file": "manipulator_of_odds.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mankind is Dead",
+    "file": "mankind_is_dead.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Man of Steel",
+    "file": "man_of_steel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Manufacturing Instructor",
+    "file": "manufacturing_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Marching Order",
+    "file": "marching_order.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Marked",
+    "file": "marked.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Martial Artist",
+    "file": "martial_artist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Masochistic",
+    "file": "masochistic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mass Recovery",
+    "file": "mass_recovery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mass Treatment",
+    "file": "mass_treatment.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mates Pace",
+    "file": "mates_pace.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Medical Sight",
+    "file": "medical_sight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Medics Call",
+    "file": "medics_call.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Medics Pace",
+    "file": "medics_pace.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Men",
+    "file": "men.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mentally Unstable",
+    "file": "mentally_unstable.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Miracle Hands",
+    "file": "miracle_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "MM Elusive Fighter",
+    "file": "mm_elusive_fighter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "MM Low Profile",
+    "file": "mm_low_profile.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "MM Quick Hands",
+    "file": "mm_quick_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "MM Small Target",
+    "file": "mm_small_target.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "MM Underdog's Grit",
+    "file": "mm_underdogs_grit.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Mobile Hospital",
+    "file": "mobile_hospital.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Momentum Lone's",
+    "file": "momentum_lone_s.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Momentum",
+    "file": "momentum.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Moving in Silence",
+    "file": "moving_in_silence.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Muffler",
+    "file": "muffler.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Muscle Memory",
+    "file": "muscle_memory.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Musician",
+    "file": "musician.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Neck Slice",
+    "file": "neck_slice.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Nerve Cutter",
+    "file": "nerve_cutter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Nimble",
+    "file": "nimble.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "No Escape",
+    "file": "no_escape.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "No More Suffering",
+    "file": "no_more_suffering.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Not Afraid",
+    "file": "not_afraid.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Nothing But Hands",
+    "file": "nothing_but_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Not So Painful Now",
+    "file": "not_so_painful_now.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Oath of Mercy",
+    "file": "oath_of_mercy.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "ODM Instructor",
+    "file": "odm_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "ODM Manufacturer",
+    "file": "odm_manufacturer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "ODM Parry",
+    "file": "odm_parry.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "One with Nature",
+    "file": "one_with_nature.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "On Me",
+    "file": "on_me.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "On My Terms",
+    "file": "on_my_terms.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Onslaught",
+    "file": "onslaught.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "On the Go",
+    "file": "on_the_go.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Opportunist",
+    "file": "opportunist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Opp",
+    "file": "opp.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Orbit Master",
+    "file": "orbit_master.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Out of Range",
+    "file": "out_of_range.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Overcharged Powder",
+    "file": "overcharged_powder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Overclock",
+    "file": "overclock.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Overdrive",
+    "file": "overdrive.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Overextend",
+    "file": "overextend.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Over Here",
+    "file": "over_here.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Overwhelm",
+    "file": "overwhelm.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Painkillers",
+    "file": "painkillers.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Painless",
+    "file": "painless.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pain Tolerance",
+    "file": "pain_tolerance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Panic Flare",
+    "file": "panic_flare.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Paradisian",
+    "file": "paradisian.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Paralysis",
+    "file": "paralysis.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Patchwork",
+    "file": "patchwork.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Path Lone Wolf",
+    "file": "path_lone_wolf.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Path Medic",
+    "file": "path_medic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Path Straight Hands",
+    "file": "path_straight_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Path Witt",
+    "file": "path_witt.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Patience is Key",
+    "file": "patience_is_key.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Payback",
+    "file": "payback.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pebble",
+    "file": "pebble.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Perfected Kill",
+    "file": "perfected_kill.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Perfect Game",
+    "file": "perfect_game.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Perfect Pitch",
+    "file": "perfect_pitch.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Permissible Death",
+    "file": "permissible_death.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pianissimo",
+    "file": "pianissimo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pinpoint Location",
+    "file": "pinpoint_location.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pit Stop",
+    "file": "pit_stop.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Play Dead",
+    "file": "play_dead.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pocket Searcher",
+    "file": "pocket_searcher.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Point Blank",
+    "file": "point_blank.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Poisoner",
+    "file": "poisoner.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Post Mortem III",
+    "file": "post_mortem_iii.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Post Mortem II",
+    "file": "post_mortem_ii.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Post Mortem I",
+    "file": "post_mortem_i.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Powder Burn",
+    "file": "powder_burn.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Power of Arrest",
+    "file": "power_of_arrest.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Practised Hands",
+    "file": "practised_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Precise Acrobatics",
+    "file": "precise_acrobatics.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Precise Swing",
+    "file": "precise_swing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Predator",
+    "file": "predator.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Predators Patience",
+    "file": "predators_patience.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Preservation",
+    "file": "preservation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pressure",
+    "file": "pressure.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pressure Storage",
+    "file": "pressure_storage.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pressurized",
+    "file": "pressurized.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Prestissimo",
+    "file": "prestissimo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Prodigy",
+    "file": "prodigy.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Proficient Reloading",
+    "file": "proficient_reloading.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Prophet New Faith",
+    "file": "prophet_new_faith.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Protect the Patient",
+    "file": "protect_the_patient.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Puffguard",
+    "file": "puffguard.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Pursuit",
+    "file": "pursuit.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Check",
+    "file": "quick_check.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Cuffs",
+    "file": "quick_cuffs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Departure",
+    "file": "quick_departure.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Draw",
+    "file": "quick_draw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Hands",
+    "file": "quick_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Recovery",
+    "file": "quick_recovery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick Response",
+    "file": "quick_response.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Quick to Act",
+    "file": "quick_to_act.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Radial Genius",
+    "file": "radial_genius.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Rahhhhhh",
+    "file": "rahhhhhh.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Rapid Response",
+    "file": "rapid_response.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Reach",
+    "file": "reach.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Read the Room",
+    "file": "read_the_room.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Rebound",
+    "file": "rebound.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Recycler",
+    "file": "recycler.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Reel",
+    "file": "reel.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Reinforced Rig",
+    "file": "reinforced_rig.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Rescue Rush",
+    "file": "rescue_rush.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Resilience",
+    "file": "resilience.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Resonance",
+    "file": "resonance.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Resourceful Medic",
+    "file": "resourceful_medic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Return to Duty",
+    "file": "return_to_duty.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Reverse Grip",
+    "file": "reverse_grip.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Rise and Shine",
+    "file": "rise_and_shine.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Road Band",
+    "file": "road_band.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Road Legs",
+    "file": "road_legs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Saboteur",
+    "file": "saboteur.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Safe Extraction",
+    "file": "safe_extraction.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Safety Line",
+    "file": "safety_line.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Same Road",
+    "file": "same_road.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Savior's Grace",
+    "file": "savior_s_grace.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Scar Tissue",
+    "file": "scar_tissue.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Scrapper",
+    "file": "scrapper.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Second Life",
+    "file": "second_life.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Second Nature",
+    "file": "second_nature.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Second Skin",
+    "file": "second_skin.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Second Wind Horse",
+    "file": "second_wind_horse_.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Second Wind",
+    "file": "second_wind.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "See Through World",
+    "file": "see_through_world.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Self Suture",
+    "file": "self_suture.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sense of Help",
+    "file": "sense_of_help.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Serpents Fang",
+    "file": "serpents_fang.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Servant of One",
+    "file": "servant_of_one.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shadow Recovery",
+    "file": "shadow_recovery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shadow Step",
+    "file": "shadow_step.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shake Off",
+    "file": "shake_off.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Share the Burden",
+    "file": "share_the_burden.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sharpshooter",
+    "file": "sharpshooter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Armored",
+    "file": "shifter_armored.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Attack",
+    "file": "shifter_attack.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Beast",
+    "file": "shifter_beast.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Colossal",
+    "file": "shifter_colossal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Female",
+    "file": "shifter_female.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Jaw",
+    "file": "shifter_jaw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Vigor",
+    "file": "shifter_vigor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shifter Warhammer",
+    "file": "shifter_warhammer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shockwave",
+    "file": "shockwave.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Shoulder to Shoulder",
+    "file": "shoulder_to_shoulder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sidestep",
+    "file": "sidestep.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Signaler",
+    "file": "signaler.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sign Instructor",
+    "file": "sign_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Silent Takedown",
+    "file": "silent_takedown.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Siphon",
+    "file": "siphon.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sixth Sense",
+    "file": "sixth_sense.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Skilled Abductor",
+    "file": "skilled_abductor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Skitter Away",
+    "file": "skitter_away.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sky Dancer",
+    "file": "sky_dancer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Slash Consistency",
+    "file": "slash_consistency.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sleeper Takedown",
+    "file": "sleeper_takedown.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sling Master",
+    "file": "sling_master.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Slippery",
+    "file": "slippery.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Slipstream",
+    "file": "slipstream.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sly Rabbit",
+    "file": "sly_rabbit.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Smart Targetting",
+    "file": "smart_targetting.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Smooth Criminal",
+    "file": "smooth_criminal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Snap Boost",
+    "file": "snap_boost.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Snap Hook",
+    "file": "snap_hook.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Soft Hinges",
+    "file": "soft_hinges.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Soft Landing",
+    "file": "soft_landing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Speedometer",
+    "file": "speedometer.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stable Landing",
+    "file": "stable_landing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stance Change",
+    "file": "stance_change.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stand Or Fall",
+    "file": "stand_or_fall.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stand Your Ground",
+    "file": "stand_your_ground.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steady Breathing",
+    "file": "steady_breathing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steady Hands",
+    "file": "steady_hands.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steady Nerve",
+    "file": "steady_nerve.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steady Stride",
+    "file": "steady_stride.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steam Heal",
+    "file": "steam_heal.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Steamroller",
+    "file": "steamroller.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stim Shot",
+    "file": "stim_shot.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stoic",
+    "file": "stoic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stone Skin",
+    "file": "stone_skin.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Street Footing",
+    "file": "street_footing.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Strength Testament",
+    "file": "strength_testament.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stronger Together",
+    "file": "stronger_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Studied Conservationist",
+    "file": "studied_conservationist.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sturdy Frame",
+    "file": "sturdy_frame.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Sturdy Limbs",
+    "file": "sturdy_limbs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Stutter Dodge",
+    "file": "stutter_dodge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Supply Pinpoint",
+    "file": "supply_pinpoint.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Suppressive Fire",
+    "file": "suppressive_fire.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Surgeon General",
+    "file": "surgeon_general.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Surgeons Hand",
+    "file": "surgeons_hand.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Surge",
+    "file": "surge.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Surpassing Limits",
+    "file": "surpassing_limits.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Surprise Attack",
+    "file": "surprise_attack.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Survivor",
+    "file": "survivor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Swift Blade",
+    "file": "swift_blade.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Swift Retreat",
+    "file": "swift_retreat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Switcheroo",
+    "file": "switcheroo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Swordsman",
+    "file": "swordsman.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tackle",
+    "file": "tackle.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tank",
+    "file": "tank.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tasty Target",
+    "file": "tasty_target.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tc Instructor",
+    "file": "tc_instructor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Team Effort",
+    "file": "team_effort.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tempo",
+    "file": "tempo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Terminal Velocity",
+    "file": "terminal_velocity.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Conductor",
+    "file": "the_conductor.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Duelist's Draw",
+    "file": "the_duelist_s_draw.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Last Act",
+    "file": "the_last_act.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Quiet Oath",
+    "file": "the_quiet_oath.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Samurai",
+    "file": "the_samurai.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "The Strength From Within",
+    "file": "the_strength_from_within.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thick Hairs",
+    "file": "thick_hairs.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thick Knuckles",
+    "file": "thick_knuckles.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thick Meat",
+    "file": "thick_meat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thick Skin",
+    "file": "thick_skin.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thick Skull",
+    "file": "thick_skull.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Thrillseeker",
+    "file": "thrillseeker.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tight Squad",
+    "file": "tight_squad.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Time to Go",
+    "file": "time_to_go.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tired Soul",
+    "file": "tired_soul.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tireless Medic",
+    "file": "tireless_medic.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Titan Bane",
+    "file": "titan_bane.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Titan Down",
+    "file": "titan_down.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tone Deaf",
+    "file": "tone_deaf.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tongue Marleyan",
+    "file": "tongue_marleyan.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tongue Sign",
+    "file": "tongue_sign.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "To the Finish",
+    "file": "to_the_finish.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tougher Together",
+    "file": "tougher_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tough Meat",
+    "file": "tough_meat.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Trackstar",
+    "file": "trackstar.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Trained Eye",
+    "file": "trained_eye.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Trained Supporter",
+    "file": "trained_supporter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Triage Pace",
+    "file": "triage_pace.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Triage",
+    "file": "triage.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "True Deviant",
+    "file": "true_deviant.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Truly Alone",
+    "file": "truly_alone.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Tunnel Vision",
+    "file": "tunnel_vision.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Two Handed",
+    "file": "two_handed.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Ultimate Commitment",
+    "file": "ultimate_commitment.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Uncaptivated Kill",
+    "file": "uncaptivated_kill.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Under Pressure",
+    "file": "under_pressure.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Unfazed Warrior",
+    "file": "unfazed_warrior.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Unflinching",
+    "file": "unflinching.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "United Together",
+    "file": "united_together.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Unstoppable Force",
+    "file": "unstoppable_force.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Unteachable",
+    "file": "unteachable.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Untouchable",
+    "file": "untouchable.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Unyielding",
+    "file": "unyielding.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Valiant Partners",
+    "file": "valiant_partners.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Velocity Calculation",
+    "file": "velocity_calculation.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Veteran of It",
+    "file": "veteran_of_it.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Veteran",
+    "file": "veteran.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "View Finder",
+    "file": "view_finder.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Vivacissimo",
+    "file": "vivacissimo.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Volley Line",
+    "file": "volley_line.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Walk It Off",
+    "file": "walk_it_off.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Warden Belt",
+    "file": "warden_belt.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Watchful Eye",
+    "file": "watchful_eye.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Weight Lifter",
+    "file": "weight_lifter.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Well Focused",
+    "file": "well_focused.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "We'll Make It",
+    "file": "we_ll_make_it.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Well Rested",
+    "file": "well_rested.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Whetstone",
+    "file": "whetstone.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Wide Arc",
+    "file": "wide_arc.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Will to Protect",
+    "file": "will_to_protect.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Will to Stand Up Straight",
+    "file": "will_to_stand_up_straight.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Will to Survive",
+    "file": "will_to_survive.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Wire Sense",
+    "file": "wire_sense.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Workhorse",
+    "file": "workhorse.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Wrestler",
+    "file": "wrestler.png"
+  },
+  {
+    "category": "Talent Cards",
+    "name": "Yes We Can",
+    "file": "yes_we_can.png"
+  }
+]
