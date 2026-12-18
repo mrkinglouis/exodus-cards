@@ -58,6 +58,7 @@ select:focus { border-color: #77776f; box-shadow: 0 0 0 2px #ffffff0d; }
   border: 1px solid var(--border); border-radius: 10px;
   transition: background .14s ease, border-color .14s ease;
 }
+
 .card { cursor: zoom-in; transition: background .14s ease, border-color .14s ease, transform .14s ease, box-shadow .14s ease; }
 .card:hover { background: var(--surface-hover); border-color: var(--border-hover); transform: translateY(-2px); box-shadow: 0 8px 20px #0006; }
 .card:focus-visible { outline: 2px solid #9a9a92; outline-offset: 2px; }
@@ -102,6 +103,65 @@ select:focus { border-color: #77776f; box-shadow: 0 0 0 2px #ffffff0d; }
   h1 { font-size: 22px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
 }
+/* ---- polish ---- */
+html { scrollbar-gutter: stable; }
+h1 { margin-bottom: 8px; }
+.controls {
+  position: sticky; top: 0; z-index: 20; margin: 0 -28px 8px; padding: 12px 28px;
+  background: #171717e6; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .25s ease;
+}
+.controls.stuck { border-bottom-color: var(--border); box-shadow: 0 12px 24px -16px #000c; }
+.kbd {
+  position: absolute; top: 50%; right: 10px; transform: translateY(-50%); min-width: 22px; padding: 2px 6px;
+  border: 1px solid var(--border); border-radius: 5px; color: var(--muted); text-align: center;
+  font: 12px/1.3 ui-monospace, Menlo, Consolas, monospace; pointer-events: none; transition: opacity .15s ease;
+}
+#search:focus ~ .kbd, #search:not(:placeholder-shown) ~ .kbd { opacity: 0; }
+@media (hover: none) { .kbd, .lb-hint { display: none; } }
+.card { position: relative; }
+.card img { opacity: 0; transition: opacity .35s ease; }
+.card img.loaded { opacity: 1; }
+.card.loading::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(100deg, transparent 35%, #ffffff0d 50%, transparent 65%);
+  background-size: 250% 100%; animation: shimmer 1.3s linear infinite;
+}
+@keyframes shimmer { from { background-position: 150% 0; } to { background-position: -50% 0; } }
+.card.enter { animation: rise .38s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--i, 0) * 16ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+.card:active { transform: scale(.985); }
+.empty p { margin: 0 0 14px; }
+.reset {
+  padding: 9px 16px; color: var(--text); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 9px; font: inherit; font-size: 14px; cursor: pointer; transition: background .14s ease, border-color .14s ease;
+}
+.reset:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+#to-top {
+  position: fixed; right: 18px; bottom: 18px; z-index: 15; display: grid; place-items: center; width: 44px; height: 44px;
+  border: 1px solid var(--border); border-radius: 50%; background: #202020e6; color: var(--text); font-size: 20px; cursor: pointer;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s, background .14s ease, border-color .14s ease;
+}
+#to-top.show { opacity: 1; visibility: visible; transform: none; }
+#to-top:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+.lb-figure.nav-next { animation: slide-next .2s ease; }
+.lb-figure.nav-prev { animation: slide-prev .2s ease; }
+@keyframes slide-next { from { opacity: 0; transform: translateX(28px); } }
+@keyframes slide-prev { from { opacity: 0; transform: translateX(-28px); } }
+.lb-hint { color: #77776f; font-size: 12px; }
+@media (max-width: 560px) {
+  .controls { margin: 0 -14px 8px; padding: 8px 14px; gap: 8px; }
+  .controls.away { transform: translateY(-110%); }
+  #to-top { right: 12px; bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.enter, .card.loading::after, .lb-figure.nav-next, .lb-figure.nav-prev { animation: none; }
+  .card, .card img, .lightbox, .lb-figure, #to-top, .controls { transition: none; }
+  .card:hover, .card:active { transform: none; }
+}
 </style>
 </head>
 <body>
@@ -112,6 +172,7 @@ select:focus { border-color: #77776f; box-shadow: 0 0 0 2px #ffffff0d; }
       <span class="search-icon" aria-hidden="true">⌕</span>
       <input id="search" type="search" placeholder="Search cards…" autocomplete="off" aria-label="Search cards">
       <button id="clear" aria-label="Clear search">×</button>
+      <kbd class="kbd" aria-hidden="true">/</kbd>
     </div>
     <label class="select-wrap">Sort
       <select id="sort" aria-label="Sort cards">
@@ -140,8 +201,9 @@ select:focus { border-color: #77776f; box-shadow: 0 0 0 2px #ffffff0d; }
     <div class="count" id="count">0 cards</div>
   </div>
   <section class="grid" id="grid" aria-live="polite"></section>
-  <div class="empty" id="empty">No matching cards.</div>
+  <div class="empty" id="empty"><p>No matching cards.</p><button class="reset" id="reset" type="button">Clear search and filters</button></div>
 </main>
+<button id="to-top" type="button" aria-label="Back to top">↑</button>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Card preview" aria-hidden="true">
   <button class="lb-btn lb-close" id="lb-close" aria-label="Close (Esc)">×</button>
   <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous card">‹</button>
@@ -150,6 +212,7 @@ select:focus { border-color: #77776f; box-shadow: 0 0 0 2px #ffffff0d; }
     <img id="lb-img" alt="">
     <div class="lb-fallback" id="lb-fallback"></div>
     <figcaption class="lb-caption" id="lb-caption"></figcaption>
+    <div class="lb-hint">← → to browse · Esc to close</div>
   </figure>
 </div>
 <script>
@@ -175,12 +238,22 @@ const lb = document.getElementById("lightbox");
 const lbImg = document.getElementById("lb-img");
 const lbFallback = document.getElementById("lb-fallback");
 const lbCaption = document.getElementById("lb-caption");
+const lbFigure = document.querySelector(".lb-figure");
 
-function showCard(i) {
+function showCard(i, dir = 0) {
   const n = visible.length;
   if (!n) return closeLightbox();
   current = (i + n) % n;
   const card = visible[current];
+  if (dir) {
+    lbFigure.classList.remove("nav-next", "nav-prev");
+    void lbFigure.offsetWidth;
+    lbFigure.classList.add(dir > 0 ? "nav-next" : "nav-prev");
+  }
+  for (const k of [1, -1, 2]) {          // warm the cache so next/prev appear instantly
+    const nb = visible[(current + k + n) % n];
+    if (nb) new Image().src = "cards/" + encodeURIComponent(nb.file);
+  }
   lbImg.style.display = "block";
   lbFallback.style.display = "none";
   lbImg.onerror = () => {
@@ -199,6 +272,7 @@ function showCard(i) {
 }
 function openLightbox(i) {
   lastFocus = document.activeElement;
+  lbFigure.classList.remove("nav-next", "nav-prev");
   showCard(i);
   lb.classList.add("open");
   lb.setAttribute("aria-hidden", "false");
@@ -213,17 +287,70 @@ function closeLightbox() {
   if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
 }
 document.getElementById("lb-close").addEventListener("click", closeLightbox);
-document.getElementById("lb-prev").addEventListener("click", e => { e.stopPropagation(); showCard(current - 1); });
-document.getElementById("lb-next").addEventListener("click", e => { e.stopPropagation(); showCard(current + 1); });
+document.getElementById("lb-prev").addEventListener("click", e => { e.stopPropagation(); showCard(current - 1, -1); });
+document.getElementById("lb-next").addEventListener("click", e => { e.stopPropagation(); showCard(current + 1, 1); });
 lb.addEventListener("click", e => { if (!e.target.closest(".lb-figure img, .lb-btn")) closeLightbox(); });
 document.addEventListener("keydown", e => {
   if (current < 0) return;
   if (e.key === "Escape") closeLightbox();
-  else if (e.key === "ArrowLeft") showCard(current - 1);
-  else if (e.key === "ArrowRight") showCard(current + 1);
+  else if (e.key === "ArrowLeft") showCard(current - 1, -1);
+  else if (e.key === "ArrowRight") showCard(current + 1, 1);
 });
+let touchStart = null;
+lb.addEventListener("touchstart", e => { const t = e.touches[0]; touchStart = { x: t.clientX, y: t.clientY }; }, { passive: true });
+lb.addEventListener("touchend", e => {
+  if (!touchStart) return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - touchStart.x, dy = t.clientY - touchStart.y;
+  touchStart = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) showCard(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+  else if (dy > 90 && dy > Math.abs(dx) * 1.5) closeLightbox();
+}, { passive: true });
 
-function render() {
+const controls = document.querySelector(".controls");
+const toTop = document.getElementById("to-top");
+const media = q => (window.matchMedia ? matchMedia(q) : { matches: false });
+const reduceMotion = media("(prefers-reduced-motion: reduce)").matches;
+const isMobile = media("(max-width: 560px)");
+const raf = window.requestAnimationFrame ? fn => requestAnimationFrame(fn) : fn => setTimeout(fn, 16);
+const PREFS_KEY = "talentCards.prefs";
+
+// One element per card, built once and reused, so typing never reloads images or makes them flicker.
+const cardEls = new Map();
+function buildCard(card) {
+  const item = document.createElement("article");
+  item.className = "card loading";
+  item.tabIndex = 0;
+  item.setAttribute("role", "button");
+  item.setAttribute("aria-label", "Enlarge " + card.name);
+  item.addEventListener("click", () => openLightbox(visible.indexOf(card)));
+  item.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(visible.indexOf(card)); }
+  });
+  const img = document.createElement("img");
+  img.alt = card.name;
+  img.loading = "lazy";
+  img.onload = () => { img.classList.add("loaded"); item.classList.remove("loading"); };
+  img.onerror = () => {
+    const fallback = document.createElement("div");
+    fallback.className = "fallback";
+    const mark = document.createElement("div");
+    mark.className = "fallback-mark";
+    mark.textContent = initials(card.name);
+    const label = document.createElement("div");
+    label.className = "fallback-name";
+    label.textContent = card.name;
+    fallback.append(mark, label);
+    img.replaceWith(fallback);
+    item.classList.remove("loading");
+  };
+  img.src = "cards/" + encodeURIComponent(card.file);
+  if (img.complete && img.naturalWidth) img.onload();
+  item.append(img);
+  return item;
+}
+
+function render({ animate = false } = {}) {
   const q = search.value.trim().toLocaleLowerCase();
   const rarityFilter = filterSel.value === "rarity" && raritySel.value !== "all" ? raritySel.value : null;
   const matches = cards.filter(c =>
@@ -236,59 +363,108 @@ function render() {
     : mode === "rarity" ? (a, b) => (RARITY_ORDER[b.rarity] ?? -1) - (RARITY_ORDER[a.rarity] ?? -1) || byName(a, b)
     : byName);
   visible = matches;
-  const fragment = document.createDocumentFragment();
 
-  for (const card of matches) {
-    const item = document.createElement("article");
-    item.className = "card";
-    item.tabIndex = 0;
-    item.setAttribute("role", "button");
-    item.setAttribute("aria-label", "Enlarge " + card.name);
-    item.addEventListener("click", () => openLightbox(matches.indexOf(card)));
-    item.addEventListener("keydown", e => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(matches.indexOf(card)); }
-    });
-    const img = document.createElement("img");
-    img.src = "cards/" + encodeURIComponent(card.file);
-    img.alt = card.name;
-    img.loading = "lazy";
-    img.onerror = () => {
-      const fallback = document.createElement("div");
-      fallback.className = "fallback";
-      const mark = document.createElement("div");
-      mark.className = "fallback-mark";
-      mark.textContent = initials(card.name);
-      const label = document.createElement("div");
-      label.className = "fallback-name";
-      label.textContent = card.name;
-      fallback.append(mark, label);
-      img.replaceWith(fallback);
-    };
-    item.append(img);
-    fragment.append(item);
+  const els = matches.map(card => {
+    let el = cardEls.get(card.file);
+    if (!el) { el = buildCard(card); cardEls.set(card.file, el); }
+    return el;
+  });
+  for (const el of cardEls.values()) el.classList.remove("enter");
+  grid.replaceChildren(...els);
+  if (animate && !reduceMotion) {
+    void grid.offsetWidth;                // restart the animation
+    els.slice(0, 36).forEach((el, i) => { el.style.setProperty("--i", i); el.classList.add("enter"); });
   }
 
-  grid.replaceChildren(fragment);
   grid.style.display = matches.length ? "grid" : "none";
   empty.style.display = matches.length ? "none" : "block";
   count.textContent = (q || rarityFilter) ? `${matches.length} / ${cards.length} cards` : `${cards.length} cards`;
   clear.style.display = search.value ? "block" : "none";
 }
-search.addEventListener("input", render);
-sortSel.addEventListener("change", render);
-raritySel.addEventListener("change", render);
+
+// Keep the first result visible after the list changes, since the page may be scrolled far down.
+function jumpToResults(smooth) {
+  const top = grid.getBoundingClientRect().top + window.scrollY - controls.offsetHeight - 12;
+  if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: smooth && !reduceMotion ? "smooth" : "auto" });
+}
+
+function savePrefs() {
+  try { localStorage.setItem(PREFS_KEY, JSON.stringify({ sort: sortSel.value, filter: filterSel.value, rarity: raritySel.value })); }
+  catch (e) { /* storage unavailable: settings just won't be remembered */ }
+}
+function loadPrefs() {
+  try {
+    const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
+    if (["az", "za", "rarity"].includes(p.sort)) sortSel.value = p.sort;
+    if (p.filter === "rarity") {
+      filterSel.value = "rarity";
+      rarityWrap.style.display = "flex";
+      if ([...raritySel.options].some(o => o.value === p.rarity)) raritySel.value = p.rarity;
+    }
+  } catch (e) { /* ignore */ }
+}
+
+search.addEventListener("input", () => { render(); jumpToResults(false); });
+sortSel.addEventListener("change", () => { render({ animate: true }); jumpToResults(true); savePrefs(); });
+raritySel.addEventListener("change", () => { render({ animate: true }); jumpToResults(true); savePrefs(); });
 filterSel.addEventListener("change", () => {
   const on = filterSel.value === "rarity";
   rarityWrap.style.display = on ? "flex" : "none";
   if (!on) raritySel.value = "all";
-  render();
+  render({ animate: true });
+  jumpToResults(true);
+  savePrefs();
 });
 clear.addEventListener("click", () => {
   search.value = "";
-  render();
+  render({ animate: true });
   search.focus();
 });
-render();
+document.getElementById("reset").addEventListener("click", () => {
+  search.value = "";
+  filterSel.value = "none";
+  raritySel.value = "all";
+  rarityWrap.style.display = "none";
+  render({ animate: true });
+  savePrefs();
+});
+
+// "/" jumps to search, Esc clears it (then leaves it)
+document.addEventListener("keydown", e => {
+  if (current >= 0 || e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) return;
+  e.preventDefault();
+  search.focus();
+  search.select();
+});
+search.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  if (search.value) { search.value = ""; render({ animate: true }); } else search.blur();
+});
+
+// Scroll behaviour: shadow under the bar, back-to-top button, and on phones the bar tucks away
+// while scrolling down and returns on the slightest scroll up.
+let lastY = window.scrollY, travel = 0, ticking = false;
+function onScroll() {
+  ticking = false;
+  const y = window.scrollY;
+  controls.classList.toggle("stuck", y > 4 && controls.getBoundingClientRect().top <= 0.5);
+  toTop.classList.toggle("show", y > 700);
+  const diff = y - lastY;
+  lastY = y;
+  travel = Math.sign(diff) === Math.sign(travel) ? travel + diff : diff;
+  const focused = controls.contains(document.activeElement);
+  if (isMobile.matches && travel > 14 && y > 120 && !focused) controls.classList.add("away");
+  else if (!isMobile.matches || travel < -14 || y <= 120 || focused) controls.classList.remove("away");
+}
+window.addEventListener("scroll", () => { if (!ticking) { ticking = true; raf(onScroll); } }, { passive: true });
+window.addEventListener("resize", onScroll);
+controls.addEventListener("focusin", () => controls.classList.remove("away"));
+toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
+
+loadPrefs();
+render({ animate: true });
+onScroll();
 </script>
 </body>
 </html>
